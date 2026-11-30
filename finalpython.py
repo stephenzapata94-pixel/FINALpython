@@ -32,10 +32,14 @@ totalWaterTime()
 # ^^^ above are all my functions that i can test individually each one takes multiple inputs from the user to use in the math and will spit out a number that funstion 4 will use to calculate total watering time.
 
 while totalWaterTime() > waterWindow:
-    print(f"Your total watering time",totalWaterTime(),"hrs is over the water window, ",waterWindow, "hrs." " You will have to adjust your watering times or apply for a watering variance if they water window is set by your local governemt.")
+    print(f"Your total watering time",totalWaterTime(),"hrs is over the water window, ",waterWindow, "hrs." " You will have to adjust your watering times or apply for a watering variance if the water window is set by your local governemt.")
     ptime= int(input("How long do you want pop-ups to run? "))
     rtime= int(input("How long do you want rotors to run? "))
     mtime= int(input("How long do you want mp-rotors to run? "))
 
 if totalWaterTime() <= waterWindow > 0:
     print(f"You can water safely within the water window. Your total water time is: ", totalWaterTime(), "hrs.")
+    print (pop())
+    print(rotr ())
+    print (mp ())
+    
