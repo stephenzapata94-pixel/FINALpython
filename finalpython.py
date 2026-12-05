@@ -38,8 +38,8 @@ while totalWaterTime() > waterWindow:
     mtime= int(input("How long do you want mp-rotors to run? "))
 
 if totalWaterTime() <= waterWindow > 0:
-    print(f"You can water safely within the water window. Your total water time is: , {totalWaterTime():.2f} , hrs.")
-    print (f"Pop-up runtime {pop():.2f}")
-    print(f"Rotor runtime {rotr ():.2f}")
-    print (f"MP-rotor runtime{ mp ():.2f}")
+    print(f"You can water safely within the water window ", waterWindow, ". Your total water time is: {totalWaterTime():.2f} hrs.")
+    print (f"Pop-up runtime {pop():.2f} hrs.")
+    print(f"Rotor runtime {rotr ():.2f} hrs.")
+    print (f"MP-rotor runtime {mp ():.2f} hrs.")
     
